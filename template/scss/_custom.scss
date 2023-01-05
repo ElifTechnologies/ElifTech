@@ -4,3 +4,37 @@
         color: $white
     };
 };
+.accordion.alt-v1 {
+    .accordion-header {
+        .accordion-button:not(.collapsed) {
+            background: #9dcb3d;
+            color: #ffffff;
+        }
+        .accordion-button{
+            border-bottom: 1px solid #dee2e6;
+            padding: 10px;
+            margin-bottom: 13px;
+            background: #fff;
+            font-size: 15px;
+            border-radius: 0;
+        }
+    }
+    .accordion-body{
+        padding: 15px;
+
+        p{
+            font-size: 14px;
+            text-align: left;
+            padding-bottom: 10px;
+        }
+    }
+    .category-list{
+        padding: 0 !important;
+    }
+}
+.category-box{
+    .category-icon {
+        padding: 40px 25px;
+    }
+} 
+  
