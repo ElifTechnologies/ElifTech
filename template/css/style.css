@@ -8399,4 +8399,46 @@ ul.footer-contact li .footer-contact-info p {
 .category-box .category-icon {
   padding: 40px 25px;
 }
+
+.div-img-fluid img {
+  max-width: 100%;
+  height: auto;
+}
+
+.navbar-brand {
+  padding: 5px 0px;
+}
+.navbar-brand img {
+  height: 60px;
+}
+
+.header.sticky-top .navbar-brand {
+  padding: 5px 0px;
+}
+
+.elif-blog .blog-detail ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.elif-blog .blog-detail ul li {
+  margin-bottom: 15px;
+  color: #000000;
+  display: -webkit-box !important;
+  display: -ms-flexbox !important;
+  display: flex !important;
+}
+.elif-blog .blog-detail ul li:before {
+  content: "\f00c";
+  color: #9dcb3d !important;
+  padding-right: 0.5rem !important;
+  padding-top: 0.25rem !important;
+  font-weight: 900;
+  font-family: "Font Awesome 5 Free";
+  line-height: 1;
+  font-style: normal;
+}
+.elif-blog .blog-detail .blog-content {
+  padding: 20px 20px 0;
+}
 /*# sourceMappingURL=../css/style.css.map */
