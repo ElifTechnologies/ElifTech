@@ -8416,19 +8416,23 @@ ul.footer-contact li .footer-contact-info p {
   padding: 5px 0px;
 }
 
-.elif-blog .blog-detail ul {
+.elif-blog .blog-detail .blog-content {
+  padding: 20px 20px 0;
+}
+
+.elif-list {
   padding: 0;
   margin: 0;
   list-style: none;
 }
-.elif-blog .blog-detail ul li {
+.elif-list li {
   margin-bottom: 15px;
   color: #000000;
   display: -webkit-box !important;
   display: -ms-flexbox !important;
   display: flex !important;
 }
-.elif-blog .blog-detail ul li:before {
+.elif-list li:before {
   content: "\f00c";
   color: #9dcb3d !important;
   padding-right: 0.5rem !important;
@@ -8437,8 +8441,5 @@ ul.footer-contact li .footer-contact-info p {
   font-family: "Font Awesome 5 Free";
   line-height: 1;
   font-style: normal;
-}
-.elif-blog .blog-detail .blog-content {
-  padding: 20px 20px 0;
 }
 /*# sourceMappingURL=../css/style.css.map */
