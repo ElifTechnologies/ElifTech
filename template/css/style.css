@@ -8425,6 +8425,9 @@ ul.footer-contact li .footer-contact-info p {
   margin: 0;
   list-style: none;
 }
+.elif-list ul {
+  margin-left: -2rem;
+}
 .elif-list li {
   margin-bottom: 15px;
   color: #000000;
@@ -8444,6 +8447,13 @@ ul.footer-contact li .footer-contact-info p {
 }
 
 .elif-margin {
-  margin-top: 40px;
+  margin-top: 30px;
+}
+
+.copyright {
+  padding: 20px 0px 30px 0px;
+}
+.copyright .footer-brand img {
+  height: 62px;
 }
 /*# sourceMappingURL=../css/style.css.map */
