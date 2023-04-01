@@ -8425,9 +8425,6 @@ ul.footer-contact li .footer-contact-info p {
   margin: 0;
   list-style: none;
 }
-.elif-list ul {
-  margin-left: -2rem;
-}
 .elif-list li {
   margin-bottom: 15px;
   color: #000000;
@@ -8446,14 +8443,66 @@ ul.footer-contact li .footer-contact-info p {
   font-style: normal;
 }
 
-.elif-margin {
-  margin-top: 30px;
+@-webkit-keyframes scroll {
+  0% {
+    -webkit-transform: translateX(0);
+            transform: translateX(0);
+  }
+  100% {
+    -webkit-transform: translateX(-1750px);
+            transform: translateX(-1750px);
+  }
 }
 
-.copyright {
-  padding: 20px 0px 30px 0px;
+@keyframes scroll {
+  0% {
+    -webkit-transform: translateX(0);
+            transform: translateX(0);
+  }
+  100% {
+    -webkit-transform: translateX(-1750px);
+            transform: translateX(-1750px);
+  }
 }
-.copyright .footer-brand img {
-  height: 62px;
+.slider {
+  background: white;
+  -webkit-box-shadow: 0 10px 20px -5px rgba(0, 0, 0, 0.125);
+          box-shadow: 0 10px 20px -5px rgba(0, 0, 0, 0.125);
+  height: 50px;
+  margin: auto;
+  overflow: hidden;
+  position: relative;
+  width: 650px;
+}
+.slider::before, .slider::after {
+  background: -webkit-gradient(linear, left top, right top, from(rgb(255, 255, 255)), to(rgba(255, 255, 255, 0)));
+  background: linear-gradient(to right, rgb(255, 255, 255) 0%, rgba(255, 255, 255, 0) 100%);
+  content: "";
+  height: 100px;
+  position: absolute;
+  width: 200px;
+  z-index: 2;
+}
+.slider::after {
+  right: 0;
+  top: 0;
+  -webkit-transform: rotateZ(180deg);
+          transform: rotateZ(180deg);
+}
+.slider::before {
+  left: 0;
+  top: 0;
+}
+.slider .slide-track {
+  -webkit-animation: scroll 40s linear infinite;
+          animation: scroll 40s linear infinite;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  width: 600px;
+}
+.slider .slide {
+  height: 50px;
+  width: 100px;
 }
 /*# sourceMappingURL=../css/style.css.map */
