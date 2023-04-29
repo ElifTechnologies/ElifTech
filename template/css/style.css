@@ -4709,7 +4709,7 @@ ul.category-list li a:after {
 /* style 02 */
 .our-clients-style-02 {
   border-radius: 4px;
-  padding: 35px 0;
+  padding: 50px 0;
 }
 .our-clients-style-02 .svg-item {
   border-radius: 4px;
@@ -8416,6 +8416,7 @@ ul.footer-contact li .footer-contact-info p {
   padding: 5px 0px;
 }
 
+/* For Blogs & Services Details */
 .elif-blog .blog-detail .blog-content {
   padding: 20px 20px 0;
 }
@@ -8443,6 +8444,12 @@ ul.footer-contact li .footer-contact-info p {
   font-style: normal;
 }
 
+.elif-margin {
+  margin-top: 1.25rem;
+}
+
+/* END - For Blogs & Services Details */
+/* Carousel Slider Custom SCSS */
 @-webkit-keyframes scroll {
   0% {
     -webkit-transform: translateX(0);
@@ -8453,7 +8460,6 @@ ul.footer-contact li .footer-contact-info p {
             transform: translateX(-1750px);
   }
 }
-
 @keyframes scroll {
   0% {
     -webkit-transform: translateX(0);
@@ -8469,17 +8475,7 @@ ul.footer-contact li .footer-contact-info p {
   margin: auto;
   overflow: hidden;
   position: relative;
-  width: 878px;
-}
-.slider::after {
-  right: 0;
-  top: 0;
-  -webkit-transform: rotateZ(180deg);
-          transform: rotateZ(180deg);
-}
-.slider::before {
-  left: 0;
-  top: 0;
+  width: 740px;
 }
 .slider .slide-track {
   -webkit-animation: scroll 20s linear infinite;
@@ -8492,4 +8488,71 @@ ul.footer-contact li .footer-contact-info p {
   height: 50px;
   width: 200px;
 }
+
+/* END - Carousel Slider Custom SCSS */
+/* Additional Our Client SCSS 
+.our-clients-style-02 {
+    border-radius: 4px;
+    padding: 35px 0;
+
+    .our-client {
+        margin-top: -1.5rem !important;
+    }
+}*/
+/* END - Additional Our Client SCSS */
+/* Header Nav Bar Style Edited */
+.header-style-03 .contact-number a {
+  color: #ffffff;
+  font-size: 16px;
+  outline: medium none !important;
+  text-decoration: none !important;
+}
+.header-style-03 .contact-number a:hover {
+  color: #9dcb3d;
+}
+
+.header-style-03 .search .search-btn {
+  color: #fff;
+}
+.header-style-03 .search .search-btn:hover {
+  color: #9dcb3d;
+}
+
+.header.header-style-03.sticky-top .search .search-btn:hover {
+  color: #9dcb3d;
+}
+
+.navbar .navbar-nav .nav-item .nav-link:hover {
+  color: #9dcb3d;
+}
+
+.header.header-style-03.sticky-top .navbar .navbar-nav .nav-link:hover {
+  color: #9dcb3d;
+}
+
+/* END - Header Nav Bar Style Edited */
+/* Services Navigation Additional Style
+.col-lg-4 {
+    .category-box.category-box-style-01 {
+        border: 0.1rem solid #9dcb3d;
+        border-radius: 0.2em;
+    }
+}
+/* END - Services Navigation Additional Style*/
+/* Footer Style Updated */
+.copyright {
+  padding: 20px 0px 30px 0px;
+}
+
+.copyright .footer-brand img {
+  height: 62px;
+}
+
+/* END- Footer Style Updated */
+/* Sticky Main Navbar Additional Style */
+.navbar-collapse .navbar-nav ul li a:hover {
+  color: #9dcb3d;
+}
+
+/* END- Sticky Main Navbar Additional Style */
 /*# sourceMappingURL=../css/style.css.map */
