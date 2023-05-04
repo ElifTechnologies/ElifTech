@@ -131,20 +131,6 @@ $animationSpeed: 20s;
     }
 }
 
-/* END - Carousel Slider Custom SCSS */
-
-/* Additional Our Client SCSS 
-.our-clients-style-02 {
-    border-radius: 4px;
-    padding: 35px 0;
-
-    .our-client {
-        margin-top: -1.5rem !important;
-    }
-}*/
-
-/* END - Additional Our Client SCSS */
-
 /* Header Nav Bar Style Edited */
 .header-style-03 {
     .contact-number a {
@@ -208,15 +194,6 @@ $animationSpeed: 20s;
 }
 /* END - Header Nav Bar Style Edited */
 
-/* Services Navigation Additional Style
-.col-lg-4 {
-    .category-box.category-box-style-01 {
-        border: 0.1rem solid #9dcb3d;
-        border-radius: 0.2em;
-    }
-}
-/* END - Services Navigation Additional Style*/
-
 /* Footer Style Updated */
 .copyright{
     padding: 20px 0px 30px 0px;
@@ -249,3 +226,33 @@ $animationSpeed: 20s;
 }
 
 /* END- Sticky Main Navbar Additional Style */
+
+/* Timer Counter Additional Style*/
+
+.timer-plus {
+    &::after {
+      content: '+';
+    }
+  }
+  
+/* END-Timer Counter Additional Style*/
+
+/*Media Quries*/
+
+@media only screen and (min-width:375px) and (max-width:1081px) {
+    .d-s-none{
+        display: none !important;
+    }
+}
+
+/*End- Media Quries*/
+
+/*Paragraph Additional Style*/
+
+.text-justify {
+        text-align: justify;
+        text-justify: inter-word;
+}
+
+/*End- Paragraph Additional Style*/
+

@@ -1831,8 +1831,8 @@ textarea.form-control {
 .accordion .accordion-header .btn:after {
   content: "\f062";
   margin-left: auto;
-  -webkit-transform: rotate(0deg);
-          transform: rotate(0deg);
+  -webkit-transform: rotate(180deg);
+          transform: rotate(180deg);
   font-family: "Font Awesome 5 Free";
   font-weight: bold;
 }
@@ -1847,8 +1847,8 @@ textarea.form-control {
   color: #ffffff;
 }
 .accordion .accordion-header .accordion-button:not(.collapsed):after {
-  -webkit-transform: rotate(180deg);
-          transform: rotate(180deg);
+  -webkit-transform: rotate(0deg);
+          transform: rotate(0deg);
 }
 
 .accordion-button::after {
@@ -2979,8 +2979,8 @@ textarea.form-control {
 .accordion .accordion-header .btn:after {
   content: "\f062";
   margin-left: auto;
-  -webkit-transform: rotate(0deg);
-          transform: rotate(0deg);
+  -webkit-transform: rotate(180deg);
+          transform: rotate(180deg);
   font-family: "Font Awesome 5 Free";
   font-weight: bold;
 }
@@ -2995,8 +2995,8 @@ textarea.form-control {
   color: #ffffff;
 }
 .accordion .accordion-header .accordion-button:not(.collapsed):after {
-  -webkit-transform: rotate(180deg);
-          transform: rotate(180deg);
+  -webkit-transform: rotate(0deg);
+          transform: rotate(0deg);
 }
 
 .accordion-button::after {
@@ -8489,17 +8489,6 @@ ul.footer-contact li .footer-contact-info p {
   width: 200px;
 }
 
-/* END - Carousel Slider Custom SCSS */
-/* Additional Our Client SCSS 
-.our-clients-style-02 {
-    border-radius: 4px;
-    padding: 35px 0;
-
-    .our-client {
-        margin-top: -1.5rem !important;
-    }
-}*/
-/* END - Additional Our Client SCSS */
 /* Header Nav Bar Style Edited */
 .header-style-03 .contact-number a {
   color: #ffffff;
@@ -8531,14 +8520,6 @@ ul.footer-contact li .footer-contact-info p {
 }
 
 /* END - Header Nav Bar Style Edited */
-/* Services Navigation Additional Style
-.col-lg-4 {
-    .category-box.category-box-style-01 {
-        border: 0.1rem solid #9dcb3d;
-        border-radius: 0.2em;
-    }
-}
-/* END - Services Navigation Additional Style*/
 /* Footer Style Updated */
 .copyright {
   padding: 20px 0px 30px 0px;
@@ -8555,4 +8536,24 @@ ul.footer-contact li .footer-contact-info p {
 }
 
 /* END- Sticky Main Navbar Additional Style */
+/* Timer Counter Additional Style*/
+.timer-plus::after {
+  content: "+";
+}
+
+/* END-Timer Counter Additional Style*/
+/*Media Quries*/
+@media only screen and (min-width: 375px) and (max-width: 1081px) {
+  .d-s-none {
+    display: none !important;
+  }
+}
+/*End- Media Quries*/
+/*Paragraph Additional Style*/
+.text-justify {
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/*End- Paragraph Additional Style*/
 /*# sourceMappingURL=../css/style.css.map */
