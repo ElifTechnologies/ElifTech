@@ -237,16 +237,6 @@ $animationSpeed: 20s;
   
 /* END-Timer Counter Additional Style*/
 
-/*Media Quries*/
-
-@media only screen and (min-width:375px) and (max-width:1081px) {
-    .d-s-none{
-        display: none !important;
-    }
-}
-
-/*End- Media Quries*/
-
 /*Paragraph Additional Style*/
 
 .text-justify {
@@ -256,3 +246,119 @@ $animationSpeed: 20s;
 
 /*End- Paragraph Additional Style*/
 
+/*Whatsapp Pop-up Button Style*/ 
+.whatsapp-button {
+    position: fixed;
+    bottom: 55px;
+    left: 20px;
+    z-index: 999;
+    
+    a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 55px;
+      height: 55px;
+      background-color: #25D366;
+      border-radius: 50%;
+      box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.3);
+      color: white;
+      font-size: 35px;
+      transition: background-color 0.3s ease-in-out;
+      text-decoration: none;
+    }
+    
+    a:hover {
+      color: #25D366;  
+      background-color: white;
+    }
+    
+    i {
+      margin-top: 1px;
+    }
+
+    @media (max-width: 767px) {
+        /* Adjust styles for mobile devices */
+        bottom: 32px;
+        left: 20px;
+        
+        a {
+          width: 60px;
+          height: 60px;
+          font-size: 40px;
+        }
+    }
+    
+    @media (min-width: 768px) and (max-width: 1023px) {
+        /* Adjust styles for tablets */
+        bottom: 56px;
+        left: 20px;
+        
+        a {
+          width: 55px;
+          height: 55px;
+          font-size: 30px;
+        }
+    }
+  }
+  
+/*End- Whatsapp Pop-up Button Style*/
+
+/*SEO Pages Text in Circle*/
+
+// Variables
+$circle-color: #9dcb3d;
+$circle-background: #f8f9fa;
+
+// Mixins
+@mixin circle-style {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background-color: $circle-background;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 50px;
+  font-weight: bold;
+  border: 4px solid $circle-color;
+  color: $circle-color;
+  margin: 10px;
+}
+
+// Styles
+.circle-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+
+  .circle {
+    @include circle-style;
+  }
+
+  h4 {
+    color: $circle-color;
+    text-align: center;
+    margin-top: 6px;
+  }
+}
+/*End - SEO Pages Text in Circle*/
+
+/* Counter for SEO */
+
+.alt-count {
+    .col-lg-3 {
+      .counter {
+        .counter-icon {
+          & > span {
+            color: #9dcb3d;
+            margin-right: 25px;
+            font-size: 70px;
+            line-height: 70px;
+          }
+        }
+      }
+    }
+  }
+
+/* END - Counter for SEO */
