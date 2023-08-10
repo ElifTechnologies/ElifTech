@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="keywords" content="HTML5 Template" />
+    <meta name="description" content="IT-Hub - IT Solutions and Services Company HTML5 Template" />
+    <meta name="author" content="potenzaglobalsolutions.com" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>IT-Hub - IT Solutions and Services Company HTML5 Template</title>
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="images/favicon.ico" />
+
+    <!-- Google Font -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Rubik:wght@300;400;500&display=swap">
+
+    <!-- CSS Global Compulsory (Do not remove)-->
+    <link rel="stylesheet" href="css/font-awesome/all.min.css" />
+    <link rel="stylesheet" href="css/flaticon/flaticon.css" />
+    <link rel="stylesheet" href="css/bootstrap/bootstrap.min.css" />
+
+    <!-- Page CSS Implementing Plugins (Remove the plugin CSS here if site does not use that feature)-->
+    <link rel="stylesheet" href="css/owl-carousel/owl.carousel.min.css" />
+    <link rel="stylesheet" href="css/swiper/swiper.min.css" />
+    <link rel="stylesheet" href="css/animate/animate.min.css"/>
+    <link rel="stylesheet" href="css/magnific-popup/magnific-popup.css" />
+
+    <!-- Template Style -->
+    <link rel="stylesheet" href="css/style.css" />
+
+  </head>
+  <body>
+<div class="container">
+  <div class="col-md-12 mb-5">
+    <div class="section-title mb-4">
+      <h2>Buttons outline</h2>
+    </div>
+    <a href="#!" class="btn btn-outline-primary mb-1">Primary 1</a>
+    <a href="#!" class="btn btn-outline-primary mb-1">Primary 2</a>
+    <a href="#!" class="btn btn-outline-primary mb-1">Primary 3</a>
+    <a href="#!" class="btn btn-outline-primary mb-1">Primary 4</a>
+  </div>
+  <div class="col-md-12 mb-5">
+    <div class="section-title mb-4">
+      <h2>Add new content</h2>
+    </div>
+    <div class="row mb-3 gx-3" id="divContent">
+      
+      
+    </div>
+    
+    <a href="#!" class="btn btn-outline-primary mb-1" id="btnAddNew">Add New</a>
+  </div>
+</div>
+
+
+    
+
+    <!--=================================
+    Javascript -->
+
+    <!-- JS Global Compulsory (Do not remove)-->
+    <script src="js/jquery-3.6.0.min.js"></script>
+    <script src="js/popper/popper.min.js"></script>
+    <script src="js/bootstrap/bootstrap.min.js"></script>
+
+    <!-- Page JS Implementing Plugins (Remove the plugin script here if site does not use that feature)-->
+    <script src="js/jquery.appear.js"></script>
+    <script src="js/swiper/swiper.min.js"></script>
+    <script src="js/swiperanimation/SwiperAnimation.min.js"></script>
+    <script src="js/counter/jquery.countTo.js"></script>
+    <script src="js/owl-carousel/owl.carousel.min.js"></script>
+    <script src="js/magnific-popup/jquery.magnific-popup.min.js"></script>
+    <script src="js/jarallax/jarallax.min.js"></script>
+    <script src="js/jarallax/jarallax-video.min.js"></script>
+
+    <!-- Template Scripts (Do not remove)-->
+    <script src="js/custom.js"></script>
+    <style>
+      .btn-active {
+          border-color: #3d8dcb;
+          color: #ffffff;
+          background-color: #3d8dcb;
+      }
+    </style>
+    <script>
+      
+      $('.btn-outline-primary').click(function(){
+        $('.btn-outline-primary').removeClass('btn-active');
+        $(this).addClass('btn-active');
+      });
+      $('#btnAddNew').click(function(){
+        var newItem ='<div class="col-xl-2 col-lg-3 col-md-4 col-sm-6 mt-4" onClick="removebox(this)"><div class="category category-grid-style-01 category-border"><div class="category-item"><div class="category-icon"><i class="flaticon-monitor"></i></div><a href="#" class="category-title">Aviation</a></div></div></div>';
+        $('#divContent').append(newItem);
+      });
+      $('.custombox').bind('click',function(){
+        
+      });
+      function removebox(_this){
+        $(_this).remove();
+      }
+
+    </script>
+  </body>
+</html>
