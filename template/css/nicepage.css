@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.u-body{
+    font-family: 'Open Sans',sans-serif;
+    
+}
+.u-menu{
+    margin: 22px auto;
+    white-space: nowrap;
+  ;
+}
+.u-nav-item .u-nav-link
+{
+    color: #000000 !important;
+    font-size: 1rem !important;
+    text-transform: uppercase !important;
+    font-weight: 400 !important;
+}
+.u-navbar-toggler{
+    color: #000000;
+    position: absolute;
+    right: 50%;
+    top: 35px;
+}
+.u-section-1{
+    background-image: linear-gradient(#fc10e7, #ff5b16);
+}
